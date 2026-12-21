@@ -358,13 +358,13 @@
 
         <!--
           Formulaire compatible IZI Care (https://care.izi-corp.net).
-          - Remplacez la valeur de access_key par la clé du formulaire (IZI Care > Formulaires > Intégration > « Copier la clé »).
+          - access_key = clé du formulaire (IZI Care > Formulaires > Intégration > « Copier la clé »).
           - Le champ piège « _gotcha » doit correspondre au « Champ piège (honeypot) » configuré dans IZI Care.
           - Le champ « email » doit correspondre au « Champ contenant l'e-mail » (accusé de réception).
           - Sans JavaScript, le formulaire est envoyé normalement (IZI Care redirige vers l'URL de redirection configurée).
         -->
         <form class="form" action="https://care.izi-corp.net/api/v1/forms/submit" method="POST" novalidate data-izi-form>
-          <input type="hidden" name="access_key" value="VOTRE_CLE_IZI_CARE">
+          <input type="hidden" name="access_key" value="fd38a7deb457956d5a36edaf09634422">
           <input type="text" name="_gotcha" class="form__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
           <input type="hidden" name="source" value="isp-groupe.ci">
 
@@ -485,5 +485,6 @@
   </svg>
 
   <script src="assets/js/site.js" defer></script>
+  <script defer src="https://care.izi-corp.net/izi-analytics.js" data-site="l03djl390fzwm8h121rp"></script>
 </body>
 </html>
